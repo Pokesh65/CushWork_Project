@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!--
+    Author: Pokesh kumar V
+    GitHub: https://github.com/Pokesh65
+    Role: Web Developer
+    Description: MangaLam HDPE Pipes Product Page
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium HDPE Pipes & Coils – MangaLam HDPE Pipes</title>
+  <meta name="author" content="Pokesh kumar V" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       MAIN NAVIGATION
+  ============================================================ -->
+  <header class="main-nav" id="mainNav">
+    <div class="nav-inner container">
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="MangaLam HDPE Pipes Home">
+        <img src="./assets/gushWork-logo.png" alt="logo" class="logo-img" aria-hidden="true" loading="lazy" />
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">About Us</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-link--dropdown" aria-expanded="false" aria-haspopup="true">
+            Products <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a href="#" role="menuitem">Two For One Twister</a>
+            <a href="#" role="menuitem">TPRS Twister Machine</a>
+            <a href="#" role="menuitem">Ring Twisting Machines</a>
+            <a href="#" role="menuitem">Covering Machines</a>
+            <a href="#" role="menuitem">Heat Setting Equipment</a>
+            <a href="#" role="menuitem">Servo Controlled Winders</a>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn--primary btn--sm">Contact Us</a>
+      </nav>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="#about" class="mobile-nav__link">About Us</a>
+      <a href="#" class="mobile-nav__link">Products</a>
+      <a href="#contact" class="mobile-nav__link mobile-nav__link--cta">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       STICKY PRODUCT HEADER (appears after hero fold)
+  ============================================================ -->
+  <div class="sticky-product-bar" id="stickyBar" role="complementary" aria-label="Quick product info">
+    <div class="sticky-product-bar__inner container">
+      <div class="sticky-product-bar__info">
+        <img src="https://picsum.photos/seed/hdpe1/60/60" alt="HDPE Pipe thumbnail" class="sticky-product-bar__thumb"
+          width="40" height="40" />
+        <div>
+          <p class="sticky-product-bar__name">Premium HDPE Pipes &amp; Coils for Modern Infrastructure</p>
+          <p class="sticky-product-bar__price">₹4,80,000 – 7,90,000</p>
+        </div>
+      </div>
+      <button class="btn btn--primary btn--sm" onclick="openModal('quoteModal')">Get Custom Quote</button>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main id="main-content">
+
+    <!-- ── HERO SECTION ─────────────────────────────────────── -->
+    <section class="hero" id="hero">
+      <div class="container">
+
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="#">Products</a>
+          <span class="breadcrumb__sep" aria-hidden="true">›</span>
+          <span aria-current="page">Two For One Twister</span>
+        </nav>
+
+        <div class="hero__grid">
+
+          <!-- LEFT: Image Carousel -->
+          <div class="hero__carousel-wrap">
+            <!-- Main Image -->
+            <div class="hero__carousel" id="heroCarousel" role="region" aria-label="Product images">
+              <button class="carousel-arrow carousel-arrow--prev" id="heroPrev" aria-label="Previous image">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <div class="carousel-track-wrap">
+                <div class="carousel-track" id="heroTrack">
+                  <div class="carousel-slide" aria-label="Product image 1 of 6">
+                    <img src="./assets/PageOne_construction.jpg" alt="HDPE pipe installation at worksite"
+                      loading="eager" />
+                  </div>
+                  <div class="carousel-slide" aria-label="Product image 2 of 6">
+                    <img src="./assets/PageOne_construction.jpg" alt="HDPE coil roll storage" loading="lazy" />
+                  </div>
+                  <div class="carousel-slide" aria-label="Product image 3 of 6">
+                    <img src="./assets/PageOne_construction.jpg" alt="Premium HDPE pipes in warehouse" loading="lazy" />
+                  </div>
+                  <div class="carousel-slide" aria-label="Product image 4 of 6">
+                    <img src="./assets/PageOne_construction.jpg" alt="HDPE pipe cross section" loading="lazy" />
+                  </div>
+                  <div class="carousel-slide" aria-label="Product image 5 of 6">
+                    <img src="./assets/PageOne_construction.jpg" alt="Quality testing of HDPE pipes" loading="lazy" />
+                  </div>
+                  <div class="carousel-slide" aria-label="Product image 6 of 6">
+                    <img src="./assets/PageOne_construction.jpg" alt="HDPE pipe manufacturing process" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+
+              <button class="carousel-arrow carousel-arrow--next" id="heroNext" aria-label="Next image">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Thumbnails -->
+            <div class="carousel-thumbs" id="heroThumbs" role="list" aria-label="Image thumbnails">
+              <button class="thumb thumb--active" data-index="0" role="listitem" aria-label="Go to image 1"
+                aria-pressed="true">
+                <img src="./assets/PageOne_construction.jpg" alt="" aria-hidden="true" />
+              </button>
+              <button class="thumb" data-index="1" role="listitem" aria-label="Go to image 2" aria-pressed="false">
+                <img src="./assets/PageOne_construction.jpg" alt="" aria-hidden="true" />
+              </button>
+              <button class="thumb" data-index="2" role="listitem" aria-label="Go to image 3" aria-pressed="false">
+                <img src="./assets/PageOne_construction.jpg" alt="" aria-hidden="true" />
+              </button>
+              <button class="thumb" data-index="3" role="listitem" aria-label="Go to image 4" aria-pressed="false">
+                <img src="./assets/PageOne_construction.jpg" alt="" aria-hidden="true" />
+              </button>
+              <button class="thumb" data-index="4" role="listitem" aria-label="Go to image 5" aria-pressed="false">
+                <img src="./assets/PageOne_construction.jpg" alt="" aria-hidden="true" />
+              </button>
+              <button class="thumb" data-index="5" role="listitem" aria-label="Go to image 6" aria-pressed="false">
+                <img src="./assets/PageOne_construction.jpg" alt="" aria-hidden="true" />
+              </button>
+            </div>
+          </div><!-- end hero__carousel-wrap -->
+
+          <!-- RIGHT: Product Info -->
+          <div class="hero__info">
+            <!-- Certification Badges -->
+            <div class="cert-badges">
+              <span class="badge">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M8 1l1.8 3.6L14 5.5l-3 2.9.7 4.1L8 10.4l-3.7 2.1.7-4.1L2 5.5l4.2-.9L8 1z" fill="#3B4FCF" />
+                </svg>
+                BIS Certified
+              </span>
+              <span class="badge">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="1" y="3" width="14" height="10" rx="2" stroke="#3B4FCF" stroke-width="1.5" />
+                  <path d="M5 8h6M5 10.5h3" stroke="#3B4FCF" stroke-width="1.2" stroke-linecap="round" />
+                </svg>
+                ISO Certified
+              </span>
+              <span class="badge">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h3M10 8h3M6 5v6M10 5v6" stroke="#3B4FCF" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+                CE Certified
+              </span>
+            </div>
+
+            <!-- Heading -->
+            <h1 class="hero__title">Premium HDPE Pipes &amp; Coils for Modern Infrastructure</h1>
+
+            <!-- Feature Bullets -->
+            <ul class="feature-list">
+              <li>Leak-Proof Fusion Joints</li>
+              <li>Chemical Resistance</li>
+              <li>50+ Year Service Life</li>
+              <li>Flexible Installation</li>
+              <li>Flexible Installation</li>
+            </ul>
+
+            <!-- Price Box -->
+            <div class="price-box">
+              <p class="price-label">Price Range</p>
+              <p class="price-value">₹4,80,000 – 7,90,000</p>
+              <div class="price-tags">
+                <span class="tag tag--blue">Shipping: 6-12 days</span>
+                <span class="tag tag--yellow">Returns: If returned within 7 days</span>
+              </div>
+              <p class="price-cert">Certifications: ISO Certified, BIS Certified</p>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="hero__ctas">
+              <button class="btn btn--primary" onclick="openModal('quoteModal')">Get Custom Quote</button>
+              <button class="btn btn--outline">
+                View Technical Specs
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div><!-- end hero__info -->
+        </div><!-- end hero__grid -->
+      </div>
+    </section>
+
+    <!-- ── TRUST BAR ─────────────────────────────────────────── -->
+    <section class="trust-bar hero" aria-label="Trusted by companies">
+      <div class="container">
+        <p class="trust-bar__label">Trusted by Hundreds of Companies Globally</p>
+        <div class="trust-logos" aria-hidden="true">
+          <!-- Six logo instances -->
+          <img src="./assets/EuroFlex_solutions.png" alt="EuroFlex Solutions company image" class="trust-logo-img">
+          <img src="./assets/EuroFlex_solutions.png" alt="EuroFlex Solutions company image" class="trust-logo-img">
+          <img src="./assets/EuroFlex_solutions.png" alt="EuroFlex Solutions company image" class="trust-logo-img">
+          <img src="./assets/EuroFlex_solutions.png" alt="EuroFlex Solutions company image" class="trust-logo-img">
+          <img src="./assets/EuroFlex_solutions.png" alt="EuroFlex Solutions company image" class="trust-logo-img">
+          <img src="./assets/EuroFlex_solutions.png" alt="EuroFlex Solutions company image" class="trust-logo-img">
+
+
+          <!-- <span class="trust-logo">EURO<strong>FLEX</strong><small>WE CREATE SOLUTIONS</small></span>
+          <span class="trust-logo">EURO<strong>FLEX</strong><small>WE CREATE SOLUTIONS</small></span>
+          <span class="trust-logo">EURO<strong>FLEX</strong><small>WE CREATE SOLUTIONS</small></span>
+          <span class="trust-logo">EURO<strong>FLEX</strong><small>WE CREATE SOLUTIONS</small></span>
+          <span class="trust-logo">EURO<strong>FLEX</strong><small>WE CREATE SOLUTIONS</small></span>
+          <span class="trust-logo">EURO<strong>FLEX</strong><small>WE CREATE SOLUTIONS</small></span> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TECHNICAL SPECIFICATIONS ──────────────────────────── -->
+    <section class="tech-specs" id="specs">
+      <div class="container">
+        <h2 class="section-title section-title--light">Technical Specifications at a Glance</h2>
+        <p class="section-sub section-sub--light">Comprehensive performance data demonstrating our commitment to quality
+          and engineering excellence.</p>
+
+        <div class="specs-table-wrap" role="region" aria-label="Technical specifications table" tabindex="0">
+          <table class="specs-table">
+            <thead>
+              <tr>
+                <th scope="col">Parameter</th>
+                <th scope="col">Specification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Pipe Diameter Range</td>
+                <td>20mm to 1600mm (3/4" to 63")</td>
+              </tr>
+              <tr>
+                <td>Pressure Ratings</td>
+                <td>PN 2.5, PN 4, PN 6, PN 8, PN 10, PN 12.5, PN 16</td>
+              </tr>
+              <tr>
+                <td>Standard Dimension Ratio</td>
+                <td>SDR 33, SDR 26, SDR 21, SDR 17, SDR 13.6, SDR 11</td>
+              </tr>
+              <tr>
+                <td>Operating Temperature</td>
+                <td>-40°C to +80°C (-40°F to +176°F)</td>
+              </tr>
+              <tr>
+                <td>Service Life</td>
+                <td>50+ Years (at 20°C, PN 10)</td>
+              </tr>
+              <tr>
+                <td>Material Density</td>
+                <td>0.95 – 0.96 g/cm³</td>
+              </tr>
+              <tr>
+                <td>Certification Standards</td>
+                <td>IS 5984, ISO 4427, ASTM D3035</td>
+              </tr>
+              <tr>
+                <td>Joint Type</td>
+                <td>Butt Fusion, Electrofusion, Mechanical</td>
+              </tr>
+              <tr>
+                <td>Coil Lengths</td>
+                <td>Up to 500mm (for smaller diameters)</td>
+              </tr>
+              <tr>
+                <td>Country of Origin</td>
+                <td>🇮🇳 India</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="specs-cta">
+          <button class="btn btn--outline-light" onclick="openModal('catalogueModal')">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M9 3v9M5 8l4 4 4-4M3 15h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            Download Full Technical Datasheet
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FEATURES / WHY US ─────────────────────────────────── -->
+    <section class="features hero" id="features">
+      <div class="container">
+        <div class="features__header">
+          <h2 class="section-title">Built to Last. Engineered to Perform.</h2>
+          <p class="section-sub">From bulk bags to technical threads, Meera delivers precision solutions for every stage
+            of your packaging process.</p>
+        </div>
+
+        <div class="features__grid">
+          <!-- Card 1 -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M5 14l5 5 13-13" stroke="#3B4FCF" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Superior Chemical Resistance</h3>
+            <p class="feature-card__desc">HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal
+              pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+              aggressive environments.</p>
+          </article>
+          <!-- Card 2 -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 4c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10" stroke="#3B4FCF" stroke-width="2"
+                  stroke-linecap="round" />
+                <path d="M18 4l3 3-3 3" stroke="#3B4FCF" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Exceptional Flexibility &amp; Durability</h3>
+            <p class="feature-card__desc">HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal
+              pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+              aggressive environments.</p>
+          </article>
+          <!-- Card 3 -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <rect x="4" y="4" width="20" height="20" rx="4" stroke="#3B4FCF" stroke-width="2" />
+                <path d="M9 14h10M9 18h6" stroke="#3B4FCF" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Leak-Proof Fusion Welding</h3>
+            <p class="feature-card__desc">HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal
+              pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+              aggressive environments.</p>
+          </article>
+          <!-- Card 4 -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <circle cx="14" cy="14" r="10" stroke="#3B4FCF" stroke-width="2" />
+                <path d="M14 9v5l3 3" stroke="#3B4FCF" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Cost-Effective Long-Term Solution</h3>
+            <p class="feature-card__desc">HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal
+              pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+              aggressive environments.</p>
+          </article>
+          <!-- Card 5 -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 4l2 8h8l-6.5 4.7 2.5 8L14 20l-6 4.7 2.5-8L4 12h8L14 4z" stroke="#3B4FCF" stroke-width="2"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Environmentally Sustainable</h3>
+            <p class="feature-card__desc">HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal
+              pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+              aggressive environments.</p>
+          </article>
+          <!-- Card 6 -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 4l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4L14 4z" stroke="#3B4FCF" stroke-width="2"
+                  stroke-linejoin="round" />
+                <path d="M8 22h12" stroke="#3B4FCF" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Certified Quality Assurance</h3>
+            <p class="feature-card__desc">HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal
+              pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+              aggressive environments.</p>
+          </article>
+        </div>
+
+        <div class="features__cta">
+          <button class="btn btn--primary" onclick="openModal('quoteModal')">Request a Quote</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ───────────────────────────────────────────────── -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section-title"><span class="accent">Frequently</span> Asked Questions</h2>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion__item accordion__item--open">
+            <button class="accordion__trigger" aria-expanded="true" aria-controls="faq1">
+              What is the purpose of a laser cutter for sheet metal?
+              <span class="accordion__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="accordion__body" id="faq1" role="region">
+              <p>It is designed to cut various types of sheet metal with precision, allowing for intricate designs and
+                shapes that are essential in manufacturing processes.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq2">
+              What are the benefits of using aluminum tubing in manufacturing?
+              <span class="accordion__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="accordion__body" id="faq2" role="region" hidden>
+              <p>Aluminum tubing provides exceptional strength-to-weight ratio, excellent corrosion resistance, and easy
+                machinability. It is widely used in aerospace, automotive, and construction industries.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq3">
+              How is aluminum tubing produced?
+              <span class="accordion__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="accordion__body" id="faq3" role="region" hidden>
+              <p>Aluminum tubing is produced through extrusion, drawing, or rolling processes. The most common method is
+                hot extrusion where heated aluminum billets are forced through a die to create the desired
+                cross-section.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq4">
+              What are the common applications of aluminum tubing?
+              <span class="accordion__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="accordion__body" id="faq4" role="region" hidden>
+              <p>Common applications include structural framing, hydraulic and pneumatic systems, heat exchangers,
+                bicycle frames, marine hardware, and architectural trim components.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq5">
+              Can aluminum tubing be customized?
+              <span class="accordion__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="accordion__body" id="faq5" role="region" hidden>
+              <p>Yes, aluminum tubing can be customized in terms of diameter, wall thickness, length, alloy composition,
+                and surface treatment. Custom dies allow nearly any cross-sectional shape to be produced for specific
+                applications.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Email CTA -->
+        <div class="email-cta">
+          <div class="email-cta__text">
+            <h3 class="email-cta__title">Want us to email the entire catalogue?</h3>
+            <p class="email-cta__sub">Enter your email and an expert will share the catalogue with you.</p>
+          </div>
+          <div class="email-cta__form">
+            <input type="email" placeholder="Email Address" class="input" aria-label="Your email address" />
+            <button class="btn btn--primary">Request Catalogue</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── VERSATILE APPLICATIONS CAROUSEL (with zoom) ──────── -->
+    <section class="applications" id="applications">
+      <div class="container">
+        <div class="applications__header">
+          <div class="applications__text">
+            <h2 class="section-title">Versatile Applications Across Industries</h2>
+            <p class="section-sub">From technical textiles to packaging materials, our precision-engineered machinery
+              delivers superior performance across diverse applications.</p>
+          </div>
+          <div class="applications__nav">
+            <button class="circle-arrow" id="appPrev" aria-label="Previous application">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="circle-arrow" id="appNext" aria-label="Next application">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-bleed carousel (no container) -->
+      <div class="app-carousel" id="appCarousel" role="region" aria-label="Applications carousel">
+        <div class="app-carousel__track" id="appTrack">
+          <div class="app-card" tabindex="0">
+            <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Fishnet Manufacturing" loading="lazy" />
+            <div class="app-card__overlay">
+              <h3 class="app-card__title">Fishnet Manufacturing</h3>
+              <p class="app-card__desc">High-performance twisting solutions for packaging yarn, strapping materials, and
+                reinforcement threads used in modern packaging applications.</p>
+            </div>
+
+          </div>
+          <div class="app-card" tabindex="0">
+            <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Packaging Industry Solutions" loading="lazy" />
+            <div class="app-card__overlay">
+              <h3 class="app-card__title">Packaging Industry Solutions</h3>
+              <p class="app-card__desc">High-performance twisting solutions for packaging yarn, strapping materials, and
+                reinforcement threads used in modern packaging applications.</p>
+            </div>
+
+          </div>
+          <div class="app-card" tabindex="0">
+            <img src="./assets/fish_manufacturing_hdpe.jpg" alt="FIBC and Woven Sack" loading="lazy" />
+            <div class="app-card__overlay">
+              <h3 class="app-card__title">FIBC and Woven Sack</h3>
+              <p class="app-card__desc">High-performance twisting solutions for packaging yarn, strapping materials, and
+                reinforcement threads used in modern packaging applications.</p>
+            </div>
+
+          </div>
+          <div class="app-card" tabindex="0">
+            <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Carpet and Rugs Industry" loading="lazy" />
+            <div class="app-card__overlay">
+              <h3 class="app-card__title">Carpet and Rugs Industry</h3>
+              <p class="app-card__desc">High-performance twisting solutions for packaging yarn, strapping materials, and
+                reinforcement threads used in modern packaging applications.</p>
+            </div>
+
+          </div>
+          <div class="app-card" tabindex="0">
+            <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Technical Textiles" loading="lazy" />
+            <div class="app-card__overlay">
+              <h3 class="app-card__title">Technical Textiles</h3>
+              <p class="app-card__desc">High-performance twisting solutions for packaging yarn, strapping materials, and
+                reinforcement threads used in modern packaging applications.</p>
+            </div>
+
+          </div>
+          <div class="app-card" tabindex="0">
+            <img src="./assets/fish_manufacturing_hdpe.jpg" alt="PPMF Tapes and Twines" loading="lazy" />
+            <div class="app-card__overlay">
+              <h3 class="app-card__title">PPMF Tapes and Twines</h3>
+              <p class="app-card__desc">High-performance twisting solutions for packaging yarn, strapping materials, and
+                reinforcement threads used in modern packaging applications.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── MANUFACTURING PROCESS ─────────────────────────────── -->
+    <section class="process" id="process">
+      <div class="container">
+        <div class="process__header">
+          <h2 class="section-title process__title">Advanced HDPE Pipe Manufacturing Process</h2>
+          <p class="section-sub">Our state-of-the-art extrusion technology ensures consistent quality, optimal material
+            properties, and dimensional accuracy in every pipe we manufacture.</p>
+        </div>
+
+        <!-- Process Tabs -->
+        <div class="process-tabs" role="tablist" aria-label="Manufacturing process steps">
+          <button class="process-tab process-tab--active" role="tab" aria-selected="true" aria-controls="proc0"
+            data-proc="0">Raw Material</button>
+          <button class="process-tab" role="tab" aria-selected="false" aria-controls="proc1"
+            data-proc="1">Extrusion</button>
+          <button class="process-tab" role="tab" aria-selected="false" aria-controls="proc2"
+            data-proc="2">Cooling</button>
+          <button class="process-tab" role="tab" aria-selected="false" aria-controls="proc3"
+            data-proc="3">Sizing</button>
+          <button class="process-tab" role="tab" aria-selected="false" aria-controls="proc4" data-proc="4">Quality
+            Control</button>
+          <button class="process-tab" role="tab" aria-selected="false" aria-controls="proc5"
+            data-proc="5">Marking</button>
+          <button class="process-tab" role="tab" aria-selected="false" aria-controls="proc6"
+            data-proc="6">Cutting</button>
+          <button class="process-tab" role="tab" aria-selected="false" aria-controls="proc7"
+            data-proc="7">Packaging</button>
+        </div>
+
+        <!-- Process Content Panels -->
+        <div class="process-panels">
+          <div class="process-panel process-panel--active" id="proc0" role="tabpanel">
+            <div class="process-panel__content">
+              <h3>High-Grade Raw Material Selection</h3>
+              <p>Vacuum sizing tanks ensure precise outer diameter while internal pressure maintains perfect roundness
+                and wall thickness uniformity.</p>
+              <ul class="feature-list">
+                <li>PE100 grade material</li>
+                <li>Optimal molecular weight distribution</li>
+              </ul>
+            </div>
+            <div class="process-panel__image">
+              <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Raw material selection process" loading="lazy" />
+              <button class="carousel-arrow carousel-arrow--prev" id="procPrev" aria-label="Previous process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button class="carousel-arrow carousel-arrow--next" id="procNext" aria-label="Next process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="process-panel" id="proc1" role="tabpanel" hidden>
+            <div class="process-panel__content">
+              <h3>Precision Extrusion Technology</h3>
+              <p>Our state-of-the-art extruders melt and form HDPE resin into uniform pipes with precise wall thickness
+                and diameter tolerances.</p>
+              <ul class="feature-list">
+                <li>Consistent melt temperature control</li>
+                <li>Advanced screw design for uniform mixing</li>
+              </ul>
+            </div>
+            <div class="process-panel__image">
+              <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Extrusion process" loading="lazy" />
+              <button class="carousel-arrow carousel-arrow--prev" id="procPrev" aria-label="Previous process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button class="carousel-arrow carousel-arrow--next" id="procNext" aria-label="Next process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="process-panel" id="proc2" role="tabpanel" hidden>
+            <div class="process-panel__content">
+              <h3>Controlled Cooling Process</h3>
+              <p>Water-cooled troughs rapidly cool the extruded pipe to lock in dimensional accuracy and ensure optimal
+                material crystallinity.</p>
+              <ul class="feature-list">
+                <li>Multi-stage cooling zones</li>
+                <li>Temperature-controlled water baths</li>
+              </ul>
+            </div>
+            <div class="process-panel__image">
+              <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Cooling process" loading="lazy" />
+              <button class="carousel-arrow carousel-arrow--prev" id="procPrev" aria-label="Previous process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button class="carousel-arrow carousel-arrow--next" id="procNext" aria-label="Next process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="process-panel" id="proc3" role="tabpanel" hidden>
+            <div class="process-panel__content">
+              <h3>Vacuum Sizing Calibration</h3>
+              <p>Precision vacuum sizing ensures exact outer dimensions meeting IS, ISO and ASTM standards for every
+                production run.</p>
+              <ul class="feature-list">
+                <li>Tight dimensional tolerances ±0.1mm</li>
+                <li>Automated diameter monitoring</li>
+              </ul>
+            </div>
+            <div class="process-panel__image">
+              <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Sizing process" loading="lazy" />
+              <button class="carousel-arrow carousel-arrow--prev" id="procPrev" aria-label="Previous process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button class="carousel-arrow carousel-arrow--next" id="procNext" aria-label="Next process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="process-panel" id="proc4" role="tabpanel" hidden>
+            <div class="process-panel__content">
+              <h3>Rigorous Quality Control</h3>
+              <p>Every pipe undergoes hydraulic pressure testing, visual inspection, and dimensional verification before
+                leaving the line.</p>
+              <ul class="feature-list">
+                <li>100% hydrostatic pressure testing</li>
+                <li>Automated defect detection systems</li>
+              </ul>
+            </div>
+            <div class="process-panel__image">
+              <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Quality control" loading="lazy" />
+              <button class="carousel-arrow carousel-arrow--prev" id="procPrev" aria-label="Previous process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button class="carousel-arrow carousel-arrow--next" id="procNext" aria-label="Next process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="process-panel" id="proc5" role="tabpanel" hidden>
+            <div class="process-panel__content">
+              <h3>Precision Laser Marking</h3>
+              <p>All pipes are laser-marked with specification data, production date, certifications, and traceability
+                codes for full accountability.</p>
+              <ul class="feature-list">
+                <li>ISO-compliant marking standards</li>
+                <li>Permanent, smear-proof identification</li>
+              </ul>
+            </div>
+            <div class="process-panel__image">
+              <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Marking process" loading="lazy" />
+              <button class="carousel-arrow carousel-arrow--prev" id="procPrev" aria-label="Previous process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button class="carousel-arrow carousel-arrow--next" id="procNext" aria-label="Next process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="process-panel" id="proc6" role="tabpanel" hidden>
+            <div class="process-panel__content">
+              <h3>Automated Pipe Cutting</h3>
+              <p>CNC-guided cutting systems deliver clean, square pipe ends to precise lengths per customer
+                specifications.</p>
+              <ul class="feature-list">
+                <li>Burr-free cut ends</li>
+                <li>Custom lengths on demand</li>
+              </ul>
+            </div>
+            <div class="process-panel__image">
+              <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Cutting process" loading="lazy" />
+              <button class="carousel-arrow carousel-arrow--prev" id="procPrev" aria-label="Previous process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button class="carousel-arrow carousel-arrow--next" id="procNext" aria-label="Next process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="process-panel" id="proc7" role="tabpanel" hidden>
+            <div class="process-panel__content">
+              <h3>Secure Packaging &amp; Dispatch</h3>
+              <p>Pipes are bundled, wrapped, and palletized to prevent transit damage, with full documentation included
+                for each shipment.</p>
+              <ul class="feature-list">
+                <li>UV-resistant protective wrap</li>
+                <li>Custom pallet and bundle sizes</li>
+              </ul>
+            </div>
+            <div class="process-panel__image">
+              <img src="./assets/fish_manufacturing_hdpe.jpg" alt="Packaging process" loading="lazy" />
+              <button class="carousel-arrow carousel-arrow--prev" id="procPrev" aria-label="Previous process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button class="carousel-arrow carousel-arrow--next" id="procNext" aria-label="Next process step">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ─────────────────────────────────────── -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">Trusted Performance. Proven Results</h2>
+        <p class="section-sub">From innovative Two-For-One Twisters to specialized heat setting machines, we deliver
+          complete solutions for modern textile manufacturing.</p>
+      </div>
+
+      <!-- Full-bleed scrollable testimonials -->
+      <div class="testimonial-track-wrap">
+        <div class="testimonial-track" id="testimonialTrack">
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">"</p>
+            <h4 class="testimonial-card__heading">Revolutionized our FIBC production efficiency!</h4>
+            <p class="testimonial-card__body">Meera Industries' TFO machines have revolutionized our FIBC production
+              efficiency. The precision engineering delivers the consistent yarn strength critical for our bulk
+              container applications.</p>
+            <div class="testimonial-card__author">
+              <img src="https://picsum.photos/seed/t1/48/48" alt="Johann Mueller" loading="lazy" width="40"
+                height="40" />
+              <div><strong>Johann Mueller</strong><span>Production Director</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">"</p>
+            <h4 class="testimonial-card__heading">Excellent support for specialized applications.</h4>
+            <p class="testimonial-card__body">The durability and performance of Meera's fishnet processing equipment has
+              significantly improved our marine product quality. Excellent support for specialized applications.</p>
+            <div class="testimonial-card__author">
+              <img src="https://picsum.photos/seed/t2/48/48" alt="Carlos Mendoza" loading="lazy" width="40"
+                height="40" />
+              <div><strong>Carlos Mendoza</strong><span>Operations Manager</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">"</p>
+            <h4 class="testimonial-card__heading">Excellent support for specialized applications.</h4>
+            <p class="testimonial-card__body">The durability and performance of Meera's fishnet processing equipment has
+              significantly improved our marine product quality. Excellent support for specialized applications.</p>
+            <div class="testimonial-card__author">
+              <img src="https://picsum.photos/seed/t3/48/48" alt="Carlos Mendoza" loading="lazy" width="40"
+                height="40" />
+              <div><strong>Carlos Mendoza</strong><span>Operations Manager</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">"</p>
+            <h4 class="testimonial-card__heading">Provides the exact specifications we need!</h4>
+            <p class="testimonial-card__body">For our technical textile applications, Meera's specialized machinery
+              provides the exact specifications we need. Their understanding of automotive textile requirements is
+              exceptional.</p>
+            <div class="testimonial-card__author">
+              <img src="https://picsum.photos/seed/t4/48/48" alt="Rajesh Kumar" loading="lazy" width="40" height="40" />
+              <div><strong>Rajesh Kumar</strong><span>Manufacturing Head</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PORTFOLIO / RELATED PRODUCTS ─────────────────────── -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <h2 class="section-title">Complete Piping Solutions Portfolio</h2>
+        <p class="section-sub">From innovative Two-For-One Twisters to specialized heat setting machines, we deliver
+          complete solutions for modern textile manufacturing.</p>
+
+        <div class="portfolio__grid">
+          <article class="portfolio-card">
+            <div class="portfolio-card__body">
+              <h3>HDPE Fittings &amp; Accessories</h3>
+              <p>Complete range of electrofusion and butt fusion fittings, including elbows, tees, reducers, and
+                couplers for seamless pipe connections.</p>
+            </div>
+            <img src="./assets/pip-solutions-img1.jpg" alt="HDPE Fittings" loading="lazy" />
+            <div class="portfolio-card__footer">
+              <button class="btn btn--ghost-full">Learn More</button>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-card__body">
+              <h3>Professional Installation Services</h3>
+              <p>Expert installation and fusion welding services ensuring optimal system performance, compliance with
+                standards, and long-term reliability.</p>
+            </div>
+            <img src="./assets/pip-solutions-img2.jpg" alt="Installation Services" loading="lazy" />
+            <div class="portfolio-card__footer">
+              <button class="btn btn--ghost-full">Learn More</button>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-card__body">
+              <h3>PE-RT Heating Pipes</h3>
+              <p>Polyethylene of Raised Temperature resistance pipes ideal for underfloor heating, radiator connections,
+                and hot water applications.</p>
+            </div>
+            <img src="./assets/pip-solutions-img1.jpg" alt="PE-RT Heating Pipes" loading="lazy" />
+            <div class="portfolio-card__footer">
+              <button class="btn btn--ghost-full">Learn More</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA BANNER ────────────────────────────────────────── -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-banner__inner">
+          <div>
+            <h3 class="cta-banner__title">Didn't find what <em>you're looking for?</em></h3>
+            <p class="cta-banner__sub">Talk to our experts for custom solutions and tailored guidance.</p>
+          </div>
+          <button class="btn btn--primary" onclick="openModal('quoteModal')">Talk to an Expert</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── RESOURCES & DOWNLOADS ─────────────────────────────── -->
+    <section class="resources" id="resources">
+      <div class="container">
+        <h2 class="section-title resources__title">Resources &amp; Downloads</h2>
+        <p class="section-sub">Get all the technical documentation and resources you need to make informed decisions
+          about our HDPE piping solutions.</p>
+
+        <div class="resource-list">
+          <div class="resource-item">
+            <span class="resource-item__name">HDPE Pipe Installation Manual (PDF)</span>
+            <a href="#" class="resource-item__link">
+              Download PDF
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 2v9M4 7l4 4 4-4M2 13h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="resource-item">
+            <span class="resource-item__name">Maintenance &amp; Inspection Handbook (PDF)</span>
+            <a href="#" class="resource-item__link">
+              Download PDF
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 2v9M4 7l4 4 4-4M2 13h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="resource-item">
+            <span class="resource-item__name">Engineering Specifications Sheet (PDF)</span>
+            <a href="#" class="resource-item__link">
+              Download PDF
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 2v9M4 7l4 4 4-4M2 13h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT / CTA DARK SECTION ───────────────────────── -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-grid__left">
+            <h2 class="contact-grid__title">Ready to Transform Your Textile Manufacturing?</h2>
+            <p class="contact-grid__desc">Get a personalized consultation and quote for machinery solutions tailored to
+              your specific production requirements.</p>
+            <hr class="contact-grid__divider" />
+            <p class="contact-grid__note">For immediate assistance, feel free to give us a direct call at
+              <strong>+91-XXX-XXX-XXXX</strong>. You can also send us a quick email at <a
+                href="mailto:info@meeraind.com" class="contact-link">info@meeraind.com</a>
+            </p>
+          </div>
+          <div class="contact-grid__right">
+            <h3 class="contact-form__label">Contact Us Today</h3>
+            <form class="contact-form" novalidate id="contactForm">
+              <input type="text" placeholder="Full Name" class="input input--dark" required aria-label="Full Name" />
+              <input type="text" placeholder="Company Name" class="input input--dark" aria-label="Company Name" />
+              <input type="email" placeholder="Email Address" class="input input--dark" required
+                aria-label="Email Address" />
+              <div class="phone-field">
+                <select class="input input--dark phone-code" aria-label="Country code">
+                  <option value="+91">+91</option>
+                  <option value="+1">+1</option>
+                  <option value="+44">+44</option>
+                  <option value="+971">+971</option>
+                </select>
+                <input type="tel" placeholder="7003026616" class="input input--dark phone-number"
+                  aria-label="Phone number" />
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">Request Custom Quote</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- end main -->
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Footer Top -->
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo logo--footer" aria-label="MangaLam HDPE Pipes Home">
+            <img src="./assets/gushWork-logo.png" alt="logo" class="logo-img" aria-hidden="true" loading="lazy" />
+
+          </a>
+        </div>
+        <p class="footer-tagline"><strong>Premium HDPE Pipes &amp; Fittings</strong><br />Manufacturer in South India
+        </p>
+      </div>
+
+      <!-- Footer Links -->
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>About Us</h4>
+          <a href="#">About Us</a>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="#">Packaging Industry Solutions</a>
+          <a href="#">Fishnet Manufacturing</a>
+          <a href="#">PPMF/Tapes and Twines</a>
+          <a href="#">FIBC and Woven Sack</a>
+          <a href="#">Carpet and Rugs Industry</a>
+          <a href="#">Technical Textiles</a>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="#">Two For One Twister</a>
+          <a href="#">TPRS Twister Machine</a>
+          <a href="#">Ring Twisting Machines</a>
+          <a href="#">Covering Machines</a>
+          <a href="#">Heat Setting Equipment</a>
+          <a href="#">Servo Controlled Winders</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>2126, Road No. 2, GIDC Sachin, Surat – 394 230 Gujarat, India</p>
+          <a href="tel:+91XXXXXXXXXX">+91-XXX-XXX-XXXX</a>
+          <a href="mailto:info@meeraind.com">info@meeraind.com</a>
+          <a href="mailto:support@meeraind.com">support@meeraind.com</a>
+          <!-- Social Icons -->
+          <div class="social-icons">
+            <a href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <rect x="2" y="2" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.5" />
+                <path d="M6 8.5V14M6 5.5v.5M10 14v-3a2 2 0 014 0v3M10 8.5V14" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Twitter/X">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <rect x="2" y="2" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="14.5" cy="5.5" r="1" fill="currentColor" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>Copyright © 2025 Meera Industries Limited | All Rights Reserved</p>
+        <div class="footer-bottom__links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       MODAL 1: DOWNLOAD CATALOGUE
+  ============================================================ -->
+  <div class="modal-overlay" id="catalogueModal" role="dialog" aria-modal="true" aria-labelledby="catalogueModalTitle"
+    aria-hidden="true">
+    <div class="modal">
+      <button class="modal__close" onclick="closeModal('catalogueModal')" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <h2 class="modal__title" id="catalogueModalTitle">Let us email the entire catalogue to you</h2>
+      <form class="modal__form" novalidate id="catalogueForm">
+        <div class="form-field">
+          <label for="catEmail" class="form-label">Your Email <span class="required" aria-hidden="true">*</span></label>
+          <input type="email" id="catEmail" placeholder="example@gmail.com" class="input" required
+            aria-required="true" />
+        </div>
+        <div class="form-field">
+          <label for="catContact" class="form-label">Your Contact (Optional)</label>
+          <input type="tel" id="catContact" placeholder="+91 0000000000" class="input" />
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Download Brochure</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 2: REQUEST A QUOTE / CALL BACK
+  ============================================================ -->
+  <div class="modal-overlay" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle"
+    aria-hidden="true">
+    <div class="modal">
+      <div class="modal_header">
+        <h2 class="modal__title" id="quoteModalTitle">Request a call back</h2>
+        <button class="modal__close" onclick="closeModal('quoteModal')" aria-label="Close modal">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+
+      </div>
+      <form class="modal__form" novalidate id="quoteForm">
+        <div class="modal_form_div">
+          <div class="form-field">
+            <input type="text" placeholder="Full Name" class="input" required aria-required="true"
+              aria-label="Full Name" />
+          </div>
+          <div class="form-field">
+            <input type="text" placeholder="Company Name" class="input" aria-label="Company Name" />
+          </div>
+          <div class="form-field">
+            <input type="email" placeholder="Email Address" class="input" required aria-required="true"
+              aria-label="Email Address" />
+          </div>
+          <div class=" phone-field">
+            <select class="input phone-code" aria-label="Country code">
+              <option value="+91">+91</option>
+              <option value="+1">+1</option>
+              <option value="+44">+44</option>
+            </select>
+            <input type="tel" placeholder="7003026616" class="input phone-number" aria-label="Phone number" />
+          </div>
+        </div>
+        <div class="modal_footer">
+          <button type="submit" class="btn btn--primary btn--full">Submit Form</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
